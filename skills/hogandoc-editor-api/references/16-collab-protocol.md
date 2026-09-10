@@ -122,7 +122,10 @@ wire 形式（REST / WS メッセージ / Op）は両トポロジで**完全に�
 
 ### `POST /api/v1/docs/{doc_id}/save` （内蔵のみ）
 
-現在の内容をタブに紐づくファイルへ保存する。未保存タブは `409 no_file_path`。応答 `{ "file_path": "…" }`。
+現在の内容をタブに紐づくファイルへ保存する。未保存タブは `409 no_file_path`。
+タブが読み込み専用の `.jhg`（MessagePack）を開いている場合は `409 read_only_format`
+（plan_455 で書き出しは `.xhg` に一本化された。エディタ側で「名前を付けて保存」
+して `.xhg` にしてから再実行する）。応答 `{ "file_path": "…" }`。
 
 ### `GET /api/v1/docs/{doc_id}/ops?since=N`
 
@@ -630,6 +633,7 @@ REST / WS とも `value` は常に文字列。`Checkbox` は JSON 上は `"a\u00
 | 404 | `not_found` | `doc_id` / `input_id` / `media_id` が存在しない |
 | 409 | `version_conflict` | `If-Match` 不一致 |
 | 409 | `no_file_path` | 未保存タブへの `save` |
+| 409 | `read_only_format` | 読み込み専用の `.jhg` を開いているタブへの `save` |
 | 410 | `history_gone` | `since` がリングバッファ範囲外 |
 | 413 | `too_large` | ボディが 32MB 超 |
 | 415 | `unsupported_format` | `format` が不正 |

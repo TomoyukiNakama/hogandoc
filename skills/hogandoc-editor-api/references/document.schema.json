@@ -2956,6 +2956,26 @@
           ],
           "description": "ODF (LibreOffice) 取込時の図形 identity (plan_351)。`Some` のとき\nODF 書き出しは焼き込みパスではなく LO ネイティブ定義で復元する。\n`preset_id` と同じく、ジオメトリを構造編集したら破棄する。",
           "default": null
+        },
+        "aspect_ratio": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "prefixItems": [
+            {
+              "type": "number",
+              "format": "float"
+            },
+            {
+              "type": "number",
+              "format": "float"
+            }
+          ],
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "スタンプ描画時に維持する縦横比 `(横, 縦)`（plan_448）。`None` = 自動\n（可視 bbox の比）。どちらかが 0 以下なら自動扱い。",
+          "default": null
         }
       },
       "required": [
