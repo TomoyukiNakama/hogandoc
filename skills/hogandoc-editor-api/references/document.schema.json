@@ -72,6 +72,11 @@
         "name": {
           "type": "string"
         },
+        "paper_size": {
+          "$ref": "#/$defs/PaperSize",
+          "description": "Paper size this template is authored for. Drives the size of the\nvirtual page shown in template-edit mode, and the invariant\n`header.height + content.height + footer.height == paper_size.height_mm()`\n(plan_470). `#[serde(default)]` keeps documents written before the\nfield existed loadable — they read back as A4 portrait, which is what\nthey were implicitly assumed to be.",
+          "default": "A4Portrait"
+        },
         "header": {
           "$ref": "#/$defs/TemplateRegion"
         },
@@ -89,6 +94,91 @@
         "footer"
       ],
       "description": "Named page template applied to sections.\nStored at document level and referenced by name from sections."
+    },
+    "PaperSize": {
+      "oneOf": [
+        {
+          "type": "string",
+          "const": "A4Portrait",
+          "description": "A4 Portrait (210 × 297 mm)"
+        },
+        {
+          "type": "string",
+          "const": "A4Landscape",
+          "description": "A4 Landscape (297 × 210 mm)"
+        },
+        {
+          "type": "string",
+          "const": "A3Portrait",
+          "description": "A3 Portrait (297 × 420 mm)"
+        },
+        {
+          "type": "string",
+          "const": "A3Landscape",
+          "description": "A3 Landscape (420 × 297 mm)"
+        },
+        {
+          "type": "string",
+          "const": "LetterPortrait",
+          "description": "US Letter Portrait (216 × 279 mm)"
+        },
+        {
+          "type": "string",
+          "const": "LetterLandscape",
+          "description": "US Letter Landscape (279 × 216 mm)"
+        },
+        {
+          "type": "string",
+          "const": "LegalPortrait",
+          "description": "US Legal Portrait (216 × 356 mm)"
+        },
+        {
+          "type": "string",
+          "const": "LegalLandscape",
+          "description": "US Legal Landscape (356 × 216 mm)"
+        },
+        {
+          "type": "string",
+          "const": "TabloidPortrait",
+          "description": "Tabloid / Ledger Portrait (279 × 432 mm)"
+        },
+        {
+          "type": "string",
+          "const": "TabloidLandscape",
+          "description": "Tabloid / Ledger Landscape (432 × 279 mm)"
+        },
+        {
+          "type": "string",
+          "const": "FoolscapPortrait",
+          "description": "Foolscap Portrait (203 × 330 mm)"
+        },
+        {
+          "type": "string",
+          "const": "FoolscapLandscape",
+          "description": "Foolscap Landscape (330 × 203 mm)"
+        },
+        {
+          "type": "string",
+          "const": "P4Portrait",
+          "description": "P4 Portrait (215 × 280 mm)"
+        },
+        {
+          "type": "string",
+          "const": "P4Landscape",
+          "description": "P4 Landscape (280 × 215 mm)"
+        },
+        {
+          "type": "string",
+          "const": "OficioPortrait",
+          "description": "Oficio (Carta) Portrait (216 × 340 mm)"
+        },
+        {
+          "type": "string",
+          "const": "OficioLandscape",
+          "description": "Oficio (Carta) Landscape (340 × 216 mm)"
+        }
+      ],
+      "description": "Paper size presets."
     },
     "TemplateRegion": {
       "type": "object",
@@ -2750,91 +2840,6 @@
         "groups"
       ],
       "description": "A page in the document."
-    },
-    "PaperSize": {
-      "oneOf": [
-        {
-          "type": "string",
-          "const": "A4Portrait",
-          "description": "A4 Portrait (210 × 297 mm)"
-        },
-        {
-          "type": "string",
-          "const": "A4Landscape",
-          "description": "A4 Landscape (297 × 210 mm)"
-        },
-        {
-          "type": "string",
-          "const": "A3Portrait",
-          "description": "A3 Portrait (297 × 420 mm)"
-        },
-        {
-          "type": "string",
-          "const": "A3Landscape",
-          "description": "A3 Landscape (420 × 297 mm)"
-        },
-        {
-          "type": "string",
-          "const": "LetterPortrait",
-          "description": "US Letter Portrait (216 × 279 mm)"
-        },
-        {
-          "type": "string",
-          "const": "LetterLandscape",
-          "description": "US Letter Landscape (279 × 216 mm)"
-        },
-        {
-          "type": "string",
-          "const": "LegalPortrait",
-          "description": "US Legal Portrait (216 × 356 mm)"
-        },
-        {
-          "type": "string",
-          "const": "LegalLandscape",
-          "description": "US Legal Landscape (356 × 216 mm)"
-        },
-        {
-          "type": "string",
-          "const": "TabloidPortrait",
-          "description": "Tabloid / Ledger Portrait (279 × 432 mm)"
-        },
-        {
-          "type": "string",
-          "const": "TabloidLandscape",
-          "description": "Tabloid / Ledger Landscape (432 × 279 mm)"
-        },
-        {
-          "type": "string",
-          "const": "FoolscapPortrait",
-          "description": "Foolscap Portrait (203 × 330 mm)"
-        },
-        {
-          "type": "string",
-          "const": "FoolscapLandscape",
-          "description": "Foolscap Landscape (330 × 203 mm)"
-        },
-        {
-          "type": "string",
-          "const": "P4Portrait",
-          "description": "P4 Portrait (215 × 280 mm)"
-        },
-        {
-          "type": "string",
-          "const": "P4Landscape",
-          "description": "P4 Landscape (280 × 215 mm)"
-        },
-        {
-          "type": "string",
-          "const": "OficioPortrait",
-          "description": "Oficio (Carta) Portrait (216 × 340 mm)"
-        },
-        {
-          "type": "string",
-          "const": "OficioLandscape",
-          "description": "Oficio (Carta) Landscape (340 × 216 mm)"
-        }
-      ],
-      "description": "Paper size presets."
     },
     "CompoundShapeTemplate": {
       "type": "object",
