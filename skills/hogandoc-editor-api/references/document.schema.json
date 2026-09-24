@@ -2784,6 +2784,11 @@
           "format": "float",
           "description": "Height in mm."
         },
+        "title": {
+          "type": "string",
+          "description": "任意のページタイトル(plan_490)。プロパティパネルとページタブに出す。\n空なら無題。",
+          "default": ""
+        },
         "blocks": {
           "type": "array",
           "items": {
