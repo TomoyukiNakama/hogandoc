@@ -2,6 +2,11 @@
 
 このプロジェクトの主な変更点を記録します。書式は [Keep a Changelog](https://keepachangelog.com/ja/1.1.0/) に、バージョン番号は [Semantic Versioning](https://semver.org/lang/ja/) に従います。
 
+## [Unreleased]
+
+### Removed
+- Windows 向け .msi インストーラの配布を終了。Windows 版は .zip のみの配布に。
+
 ## [0.3.3] - 2026-09-02
 
 ### Added

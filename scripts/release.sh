@@ -8,9 +8,9 @@
 #
 # 動作:
 #   1. リポジトリ直下の 3 つの zip を dist/ に展開
-#   2. 4 つの配布資産が揃っているか確認
+#   2. 3 つの配布資産が揃っているか確認
 #   3. Git タグを作成して push
-#   4. gh release create で Release を作成し、4 資産を添付
+#   4. gh release create で Release を作成し、3 資産を添付
 #      （CHANGELOG.md に該当バージョンの節があれば本文に使用）
 #
 # 前提: gh CLI が認証済みであること（gh auth status）
@@ -41,7 +41,6 @@ SRC_ZIPS=(hogandoc-linux.zip hogandoc-macos.zip hogandoc-windows.zip)
 ASSETS=(
   "hogandoc-linux-x86_64.AppImage"
   "hogandoc-macos-arm64.dmg"
-  "hogandoc-windows-x86_64.msi"
   "hogandoc-windows-x86_64.zip"
 )
 
@@ -73,7 +72,7 @@ for a in "${ASSETS[@]}"; do
   fi
   ASSET_PATHS+=("$DIST/$a")
 done
-echo "==> 4 つの配布資産を確認しました"
+echo "==> ${#ASSETS[@]} つの配布資産を確認しました"
 
 # --- 4. リリースノートの準備 ----------------------------------------------
 NOTES_ARGS=()
