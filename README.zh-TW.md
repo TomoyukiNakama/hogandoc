@@ -4,6 +4,8 @@
 
 這是圖形編輯軟體 **hogandoc** 的發佈儲存庫。適用於 Windows / macOS / Linux 的預先建置二進位檔透過 GitHub Release 發佈。
 
+使用 Rust、GPUI、GPUI-KIT 開發。
+
 ## 螢幕截圖
 
 ![hogandoc 螢幕截圖](docs/images/screenshot-01.png)

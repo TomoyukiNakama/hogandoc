@@ -4,6 +4,8 @@
 
 This is the distribution repository for **hogandoc**, a shape/diagram editing application. Prebuilt binaries for Windows / macOS / Linux are published as GitHub Releases.
 
+Built with Rust, GPUI, GPUI-KIT.
+
 ## Screenshot
 
 ![hogandoc screenshot](docs/images/screenshot-01.png)

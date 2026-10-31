@@ -4,6 +4,8 @@
 
 Questo è il repository di distribuzione di **hogandoc**, un’applicazione per la modifica di forme e diagrammi. I binari precompilati per Windows / macOS / Linux sono pubblicati come GitHub Releases.
 
+Sviluppato con Rust, GPUI, GPUI-KIT.
+
 ## Screenshot
 
 ![Screenshot di hogandoc](docs/images/screenshot-01.png)
