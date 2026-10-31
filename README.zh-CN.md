@@ -4,7 +4,7 @@
 
 这是图形编辑软件 **hogandoc** 的发布仓库。适用于 Windows / macOS / Linux 的预编译二进制文件通过 GitHub Release 发布。
 
-使用 Rust、GPUI、GPUI-KIT 开发。
+使用 Rust、[GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui)、[GPUI Kit](https://github.com/longbridge/gpui-kit) 开发。
 
 ## 截图
 

@@ -4,7 +4,7 @@
 
 図形編集ソフトウェア **hogandoc** の配布リポジトリです。Windows / macOS / Linux 向けのビルド済みバイナリを GitHub Release で公開しています。
 
-Rust・GPUI・GPUI-KIT を利用して開発しています。
+Rust・[GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui)・[GPUI Kit](https://github.com/longbridge/gpui-kit) を利用して開発しています。
 
 ## スクリーンショット
 

@@ -4,7 +4,7 @@
 
 Este é o repositório de distribuição do **hogandoc**, um aplicativo de edição de formas e diagramas. Binários pré-compilados para Windows / macOS / Linux são publicados como GitHub Releases.
 
-Desenvolvido com Rust, GPUI, GPUI-KIT.
+Desenvolvido com Rust, [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), [GPUI Kit](https://github.com/longbridge/gpui-kit).
 
 ## Captura de tela
 

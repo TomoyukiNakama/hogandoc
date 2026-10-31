@@ -4,7 +4,7 @@
 
 도형 편집 소프트웨어 **hogandoc**의 배포 저장소입니다. Windows / macOS / Linux용 빌드된 바이너리를 GitHub Release로 공개하고 있습니다.
 
-Rust, GPUI, GPUI-KIT로 개발되었습니다.
+Rust, [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), [GPUI Kit](https://github.com/longbridge/gpui-kit)로 개발되었습니다.
 
 ## 스크린샷
 

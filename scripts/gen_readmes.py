@@ -40,7 +40,7 @@ def switcher(cur):
 T = {
 'zh-CN': dict(
     intro='这是图形编辑软件 **hogandoc** 的发布仓库。适用于 Windows / macOS / Linux 的预编译二进制文件通过 GitHub Release 发布。',
-    built='使用 Rust、GPUI、GPUI-KIT 开发。',
+    built='使用 Rust、[GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui)、[GPUI Kit](https://github.com/longbridge/gpui-kit) 开发。',
     h_shot='截图', alt='hogandoc 截图',
     h_feat='功能', feat='hogandoc 支持基于 Microsoft Office Open XML 的图形（DrawingML）。您可以复制在 Excel 或 Word 中创建的图形并粘贴到 hogandoc 中。',
     h_dl='下载', latest='以下链接始终指向最新版本：', col_dl='下载', prev='旧版本请参阅 [Releases 页面]({rel})。',
@@ -59,7 +59,7 @@ T = {
     h_lic='许可证', lic='本软件为专有软件。详情请参阅 [LICENSE](LICENSE)。'),
 'zh-TW': dict(
     intro='這是圖形編輯軟體 **hogandoc** 的發佈儲存庫。適用於 Windows / macOS / Linux 的預先建置二進位檔透過 GitHub Release 發佈。',
-    built='使用 Rust、GPUI、GPUI-KIT 開發。',
+    built='使用 Rust、[GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui)、[GPUI Kit](https://github.com/longbridge/gpui-kit) 開發。',
     h_shot='螢幕截圖', alt='hogandoc 螢幕截圖',
     h_feat='功能', feat='hogandoc 支援以 Microsoft Office Open XML 為基礎的圖形（DrawingML）。您可以複製在 Excel 或 Word 中建立的圖形並貼到 hogandoc 中。',
     h_dl='下載', latest='以下連結一律指向最新版本：', col_dl='下載', prev='舊版本請參閱 [Releases 頁面]({rel})。',
@@ -78,7 +78,7 @@ T = {
     h_lic='授權', lic='本軟體為專有軟體。詳情請參閱 [LICENSE](LICENSE)。'),
 'ko': dict(
     intro='도형 편집 소프트웨어 **hogandoc**의 배포 저장소입니다. Windows / macOS / Linux용 빌드된 바이너리를 GitHub Release로 공개하고 있습니다.',
-    built='Rust, GPUI, GPUI-KIT로 개발되었습니다.',
+    built='Rust, [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), [GPUI Kit](https://github.com/longbridge/gpui-kit)로 개발되었습니다.',
     h_shot='스크린샷', alt='hogandoc 스크린샷',
     h_feat='기능', feat='hogandoc는 Microsoft Office Open XML 기반 도형(DrawingML)을 지원합니다. Excel이나 Word에서 만든 도형을 복사하여 hogandoc에 붙여넣을 수 있습니다.',
     h_dl='다운로드', latest='아래 링크는 항상 최신 릴리스를 가리킵니다:', col_dl='다운로드', prev='이전 버전은 [Releases 페이지]({rel})를 참조하세요.',
@@ -97,7 +97,7 @@ T = {
     h_lic='라이선스', lic='본 소프트웨어는 독점 소프트웨어입니다. 자세한 내용은 [LICENSE](LICENSE)를 참조하세요.'),
 'de': dict(
     intro='Dies ist das Distributions-Repository von **hogandoc**, einer Anwendung zum Bearbeiten von Formen und Diagrammen. Vorkompilierte Binärdateien für Windows / macOS / Linux werden als GitHub Releases veröffentlicht.',
-    built='Entwickelt mit Rust, GPUI, GPUI-KIT.',
+    built='Entwickelt mit Rust, [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), [GPUI Kit](https://github.com/longbridge/gpui-kit).',
     h_shot='Screenshot', alt='hogandoc Screenshot',
     h_feat='Funktionen', feat='hogandoc unterstützt Formen auf Basis von Microsoft Office Open XML (DrawingML). Sie können in Excel oder Word erstellte Formen kopieren und in hogandoc einfügen.',
     h_dl='Download', latest='Die Links verweisen immer auf die neueste Version:', col_dl='Download', prev='Ältere Versionen finden Sie auf der [Releases-Seite]({rel}).',
@@ -116,7 +116,7 @@ T = {
     h_lic='Lizenz', lic='Diese Software ist proprietär. Details finden Sie in [LICENSE](LICENSE).'),
 'es': dict(
     intro='Este es el repositorio de distribución de **hogandoc**, una aplicación de edición de formas y diagramas. Los binarios precompilados para Windows / macOS / Linux se publican como GitHub Releases.',
-    built='Desarrollado con Rust, GPUI, GPUI-KIT.',
+    built='Desarrollado con Rust, [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), [GPUI Kit](https://github.com/longbridge/gpui-kit).',
     h_shot='Captura de pantalla', alt='Captura de pantalla de hogandoc',
     h_feat='Funciones', feat='hogandoc es compatible con formas basadas en Microsoft Office Open XML (DrawingML). Puede copiar formas creadas en Excel o Word y pegarlas en hogandoc.',
     h_dl='Descarga', latest='Estos enlaces siempre apuntan a la versión más reciente:', col_dl='Descarga', prev='Consulte la [página de Releases]({rel}) para versiones anteriores.',
@@ -135,7 +135,7 @@ T = {
     h_lic='Licencia', lic='Este software es propietario. Consulte [LICENSE](LICENSE) para más detalles.'),
 'fr': dict(
     intro='Ceci est le dépôt de distribution de **hogandoc**, une application d’édition de formes et de diagrammes. Des binaires précompilés pour Windows / macOS / Linux sont publiés sous forme de GitHub Releases.',
-    built='Développé avec Rust, GPUI, GPUI-KIT.',
+    built='Développé avec Rust, [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), [GPUI Kit](https://github.com/longbridge/gpui-kit).',
     h_shot='Capture d’écran', alt='Capture d’écran de hogandoc',
     h_feat='Fonctionnalités', feat='hogandoc prend en charge les formes basées sur Microsoft Office Open XML (DrawingML). Vous pouvez copier des formes créées dans Excel ou Word et les coller dans hogandoc.',
     h_dl='Téléchargement', latest='Ces liens pointent toujours vers la dernière version :', col_dl='Téléchargement', prev='Consultez la [page Releases]({rel}) pour les versions précédentes.',
@@ -154,7 +154,7 @@ T = {
     h_lic='Licence', lic='Ce logiciel est propriétaire. Voir [LICENSE](LICENSE) pour plus de détails.'),
 'it': dict(
     intro='Questo è il repository di distribuzione di **hogandoc**, un’applicazione per la modifica di forme e diagrammi. I binari precompilati per Windows / macOS / Linux sono pubblicati come GitHub Releases.',
-    built='Sviluppato con Rust, GPUI, GPUI-KIT.',
+    built='Sviluppato con Rust, [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), [GPUI Kit](https://github.com/longbridge/gpui-kit).',
     h_shot='Screenshot', alt='Screenshot di hogandoc',
     h_feat='Funzionalità', feat='hogandoc supporta le forme basate su Microsoft Office Open XML (DrawingML). È possibile copiare forme create in Excel o Word e incollarle in hogandoc.',
     h_dl='Download', latest='Questi link puntano sempre all’ultima versione:', col_dl='Download', prev='Per le versioni precedenti consultare la [pagina Releases]({rel}).',
@@ -173,7 +173,7 @@ T = {
     h_lic='Licenza', lic='Questo software è proprietario. Vedere [LICENSE](LICENSE) per i dettagli.'),
 'pt': dict(
     intro='Este é o repositório de distribuição do **hogandoc**, um aplicativo de edição de formas e diagramas. Binários pré-compilados para Windows / macOS / Linux são publicados como GitHub Releases.',
-    built='Desenvolvido com Rust, GPUI, GPUI-KIT.',
+    built='Desenvolvido com Rust, [GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), [GPUI Kit](https://github.com/longbridge/gpui-kit).',
     h_shot='Captura de tela', alt='Captura de tela do hogandoc',
     h_feat='Recursos', feat='O hogandoc oferece suporte a formas baseadas no Microsoft Office Open XML (DrawingML). Você pode copiar formas criadas no Excel ou no Word e colá-las no hogandoc.',
     h_dl='Download', latest='Estes links sempre apontam para a versão mais recente:', col_dl='Download', prev='Consulte a [página de Releases]({rel}) para versões anteriores.',
